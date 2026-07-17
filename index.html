@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="+250 recursos prontos para redação Enem: temas prováveis, repertórios, modelos e estruturas para parar de escrever do zero. Acesso imediato, pagamento único, garantia de 15 dias.">
+<title>Redação em Blocos Enem — +250 recursos prontos para redação Enem</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F8FAFC;
+    --bg-alt:#F1F5F9;
+    --ink:#111827;
+    --ink-2:#4B5563;
+    --navy:#1E3A8A;
+    --blue:#2563EB;
+    --blue-100:#DBEAFE;
+    --gold:#FBBF24;
+    --green:#16A34A;
+    --white:#FFFFFF;
+    --border:#E5E7EB;
+    --shadow:0 4px 20px rgba(17,24,39,.06);
+    --shadow-md:0 10px 30px rgba(17,24,39,.09);
+    --shadow-lg:0 20px 50px rgba(30,58,138,.15);
+    --radius:16px;
+    --radius-sm:12px;
+    --maxw:1120px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4,.font-head{font-family:'Poppins','Inter',sans-serif;line-height:1.15;letter-spacing:-.02em}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  section{padding:72px 0}
+  .sec-alt{background:var(--bg-alt)}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:.8rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--blue);background:var(--blue-100);
+    padding:7px 14px;border-radius:100px;margin-bottom:18px;
+  }
+  .sec-head{max-width:760px;margin:0 auto 44px;text-align:center}
+  .sec-head h2{font-size:clamp(1.6rem,3.4vw,2.4rem);font-weight:800;margin-bottom:14px}
+  .sec-head p{font-size:1.06rem;color:var(--ink-2)}
+  .muted{color:var(--ink-2)}
+
+  /* Buttons */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    font-family:'Poppins',sans-serif;font-weight:700;font-size:1.02rem;
+    padding:16px 30px;border-radius:100px;border:none;cursor:pointer;
+    transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+    text-align:center;line-height:1.2;
+  }
+  .btn-primary{background:var(--blue);color:#fff;box-shadow:0 8px 20px rgba(37,99,235,.28)}
+  .btn-primary:hover{background:#1d4ed8;transform:translateY(-2px);box-shadow:0 12px 26px rgba(37,99,235,.36)}
+  .btn-gold{background:var(--gold);color:#3a2c00;box-shadow:0 8px 20px rgba(251,191,36,.35)}
+  .btn-gold:hover{background:#f5b208;transform:translateY(-2px)}
+  .btn-outline{background:#fff;color:var(--blue);border:2px solid var(--blue)}
+  .btn-outline:hover{background:var(--blue-100);transform:translateY(-2px)}
+  .btn-lg{padding:18px 36px;font-size:1.1rem}
+  .btn-block{display:flex;width:100%}
+  .cta-note{display:block;text-align:center;margin-top:14px;font-size:.9rem;color:var(--ink-2)}
+
+  .badges{display:flex;flex-wrap:wrap;gap:10px}
+  .pill{
+    display:inline-flex;align-items:center;gap:7px;
+    font-size:.86rem;font-weight:600;color:var(--ink);
+    background:#fff;border:1px solid var(--border);
+    padding:8px 14px;border-radius:100px;box-shadow:var(--shadow);
+  }
+  .pill svg{color:var(--green)}
+
+  .card{
+    background:var(--white);border:1px solid var(--border);border-radius:var(--radius);
+    padding:26px;box-shadow:var(--shadow);transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
+  .num{font-family:'Poppins',sans-serif;font-weight:800;font-size:2.1rem;color:var(--blue);line-height:1;margin-bottom:10px}
+  .icon-box{
+    width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+    background:var(--blue-100);color:var(--blue);margin-bottom:16px;
+  }
+  .icon-box svg{width:26px;height:26px}
+  .cta-center{text-align:center;margin-top:40px}
+
+  /* ===== Urgency bar ===== */
+  .urgency{background:var(--navy);color:#fff;text-align:center;font-size:.9rem;font-weight:600;padding:11px 16px}
+  .urgency .wrap{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding:0 20px}
+  .urgency .tag{background:var(--gold);color:#3a2c00;font-weight:800;font-size:.72rem;letter-spacing:.05em;padding:4px 10px;border-radius:6px}
+
+  /* ===== Hero ===== */
+  .hero{padding:64px 0 76px;background:linear-gradient(180deg,#fff 0%,var(--bg) 100%)}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+  .hero h1{font-size:clamp(2rem,4.6vw,3.05rem);font-weight:800;margin:18px 0}
+  .hero h1 .hl{color:var(--blue)}
+  .hero .sub{font-size:1.16rem;color:var(--ink-2);margin-bottom:24px;max-width:560px}
+  .hero .badges{margin-bottom:28px}
+  .hero-cta-note{margin-top:16px;font-size:.92rem;color:var(--ink-2);font-weight:500}
+
+  /* Hero mockup */
+  .mockup{position:relative;min-height:420px}
+  .mock-panel{
+    background:#fff;border:1px solid var(--border);border-radius:22px;box-shadow:var(--shadow-lg);
+    padding:22px;position:relative;z-index:2;
+  }
+  .mock-top{display:flex;align-items:center;gap:8px;margin-bottom:18px}
+  .mock-dot{width:11px;height:11px;border-radius:50%;background:var(--border)}
+  .mock-dot.g{background:var(--green)}.mock-dot.y{background:var(--gold)}.mock-dot.b{background:var(--blue)}
+  .mock-title{margin-left:8px;font-size:.82rem;font-weight:700;color:var(--ink-2)}
+  .mock-cards{display:grid;gap:12px}
+  .mock-item{
+    display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;
+    background:var(--bg);border:1px solid var(--border);
+  }
+  .mock-item .n{font-family:'Poppins';font-weight:800;font-size:1.15rem;color:var(--blue);min-width:44px}
+  .mock-item .t{font-weight:600;font-size:.95rem}
+  .mock-badge{
+    position:absolute;z-index:3;background:#fff;border:1px solid var(--border);border-radius:14px;
+    padding:12px 16px;box-shadow:var(--shadow-md);font-weight:700;font-size:.9rem;display:flex;align-items:center;gap:9px;
+  }
+  .mock-badge.b1{top:-18px;right:-10px;color:var(--green)}
+  .mock-badge.b2{bottom:-16px;left:-14px;color:var(--gold)}
+  .mock-glow{position:absolute;inset:auto;top:40px;left:20px;right:20px;bottom:-30px;background:radial-gradient(60% 60% at 50% 40%,rgba(37,99,235,.18),transparent);z-index:1;filter:blur(10px)}
+  .ph-note{text-align:center;font-size:.76rem;color:#94a3b8;margin-top:14px;font-style:italic}
+
+  /* Grids */
+  .grid{display:grid;gap:20px}
+  .g-2{grid-template-columns:repeat(2,1fr)}
+  .g-3{grid-template-columns:repeat(3,1fr)}
+  .g-4{grid-template-columns:repeat(4,1fr)}
+
+  /* Tabs / biblioteca */
+  .tabs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:28px}
+  .tab{
+    font-weight:600;font-size:.94rem;padding:10px 20px;border-radius:100px;cursor:pointer;
+    background:#fff;border:1px solid var(--border);color:var(--ink-2);transition:all .15s;
+  }
+  .tab:hover{border-color:var(--blue);color:var(--blue)}
+  .tab.active{background:var(--blue);color:#fff;border-color:var(--blue)}
+  .dash{
+    background:#fff;border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow-md);
+    padding:28px;max-width:760px;margin:0 auto;
+  }
+  .dash-head{display:flex;align-items:center;justify-content:space-between;padding-bottom:16px;border-bottom:1px solid var(--border);margin-bottom:18px}
+  .dash-head h4{font-size:1.15rem;font-weight:700}
+  .dash-tag{font-size:.75rem;font-weight:700;color:var(--blue);background:var(--blue-100);padding:5px 11px;border-radius:100px}
+  .dash-rows{display:grid;gap:10px}
+  .dash-row{display:flex;align-items:center;gap:12px;padding:12px 14px;background:var(--bg);border-radius:10px;font-size:.94rem}
+  .dash-row .chk{width:22px;height:22px;border-radius:6px;background:var(--blue-100);color:var(--blue);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .dash-row .chk svg{width:14px;height:14px}
+
+  /* Método timeline */
+  .method{background:var(--blue-100)}
+  .flow{display:flex;flex-wrap:wrap;align-items:stretch;justify-content:center;gap:10px;margin-top:36px}
+  .flow-step{
+    background:#fff;border:1px solid #c7d7f7;border-radius:14px;padding:16px 18px;text-align:center;
+    min-width:120px;flex:1;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;gap:8px;
+  }
+  .flow-step .fn{width:32px;height:32px;border-radius:50%;background:var(--blue);color:#fff;font-family:'Poppins';font-weight:700;font-size:.9rem;display:flex;align-items:center;justify-content:center}
+  .flow-step .fl{font-weight:700;font-size:.95rem}
+  .flow-arrow{display:flex;align-items:center;color:var(--blue);font-weight:800;font-size:1.3rem}
+
+  /* Dor cards */
+  .pain{border-left:4px solid var(--gold)}
+  .pain h4{font-size:1.06rem;font-weight:700;margin-bottom:6px}
+  .pain p{font-size:.94rem;color:var(--ink-2)}
+
+  /* Consequência */
+  .consequence{background:linear-gradient(135deg,#fff7ed 0%,#fef3c7 100%)}
+
+  /* Aluno / professor */
+  .ap-card{padding:34px}
+  .ap-card h3{font-size:1.4rem;font-weight:800;margin-bottom:6px;display:flex;align-items:center;gap:12px}
+  .ap-list{list-style:none;margin-top:18px;display:grid;gap:12px}
+  .ap-list li{display:flex;gap:12px;font-size:1rem;align-items:flex-start}
+  .ap-list li svg{color:var(--green);flex-shrink:0;margin-top:3px}
+  .ap-student{border-top:4px solid var(--blue)}
+  .ap-teacher{border-top:4px solid var(--green)}
+
+  /* Demonstração */
+  .demo{max-width:720px;margin:0 auto;display:grid;gap:14px}
+  .demo-row{background:#fff;border:1px solid var(--border);border-radius:14px;padding:18px 22px;box-shadow:var(--shadow);display:flex;gap:16px;align-items:flex-start}
+  .demo-row .dl{font-size:.72rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--blue);background:var(--blue-100);padding:6px 11px;border-radius:8px;white-space:nowrap;min-width:112px;text-align:center}
+  .demo-row.arg .dl{color:#3a2c00;background:#fef3c7}
+  .demo-row.interv{border-color:var(--green);background:#f0fdf4}
+  .demo-row.interv .dl{color:#fff;background:var(--green)}
+  .demo-row .dt{font-size:.98rem;color:var(--ink)}
+
+  /* Prova social */
+  .quote{position:relative}
+  .quote .stars{color:var(--gold);font-size:1.1rem;letter-spacing:2px;margin-bottom:12px}
+  .quote .qt{font-size:.98rem;color:var(--ink);font-style:italic;margin-bottom:18px;min-height:64px}
+  .quote .who{display:flex;align-items:center;gap:12px}
+  .avatar{width:44px;height:44px;border-radius:50%;background:var(--blue-100);color:var(--blue);display:flex;align-items:center;justify-content:center;font-weight:700}
+  .quote .who .nm{font-weight:700;font-size:.92rem}
+  .quote .who .rl{font-size:.82rem;color:var(--ink-2)}
+  .ph-flag{display:inline-block;font-size:.7rem;font-weight:700;color:#b45309;background:#fef3c7;border:1px dashed #f59e0b;padding:3px 8px;border-radius:6px;margin-bottom:12px}
+
+  /* Oferta */
+  .offer{background:var(--navy);color:#fff}
+  .offer .sec-head h2,.offer .sec-head p{color:#fff}
+  .offer .sec-head p{opacity:.85}
+  .price-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:880px;margin:0 auto;align-items:stretch}
+  .price{
+    background:#fff;color:var(--ink);border-radius:20px;padding:34px 30px;position:relative;display:flex;flex-direction:column;
+    box-shadow:var(--shadow-lg);
+  }
+  .price.feat{border:3px solid var(--gold);transform:scale(1.02)}
+  .price .ribbon{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--gold);color:#3a2c00;font-weight:800;font-size:.78rem;letter-spacing:.04em;padding:7px 18px;border-radius:100px;white-space:nowrap}
+  .price h3{font-size:1.35rem;font-weight:800;margin-bottom:4px}
+  .price .psub{color:var(--ink-2);font-size:.94rem;margin-bottom:18px}
+  .price .amount{font-family:'Poppins';font-weight:800;font-size:2.7rem;color:var(--navy);line-height:1;margin-bottom:6px}
+  .price .amount small{font-size:1rem;font-weight:600;color:var(--ink-2)}
+  .price .pay-once{font-size:.85rem;color:var(--green);font-weight:700;margin-bottom:22px}
+  .price ul{list-style:none;display:grid;gap:11px;margin-bottom:26px;flex:1}
+  .price ul li{display:flex;gap:10px;font-size:.94rem;align-items:flex-start}
+  .price ul li svg{color:var(--green);flex-shrink:0;margin-top:3px}
+  .price .feat-note{font-size:.86rem;color:var(--ink-2);font-style:italic;margin-bottom:16px;text-align:center}
+  .offer-foot{text-align:center;margin-top:30px;font-size:.95rem;opacity:.9;display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+  .offer-foot span{display:inline-flex;align-items:center;gap:7px}
+
+  /* Garantia */
+  .guarantee-card{max-width:720px;margin:0 auto;display:flex;gap:28px;align-items:center;background:#fff;border:1px solid var(--border);border-radius:20px;padding:34px;box-shadow:var(--shadow-md)}
+  .seal{width:120px;height:120px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle at 50% 40%,#dcfce7,#bbf7d0);border:4px solid var(--green);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#166534;text-align:center}
+  .seal .sd{font-family:'Poppins';font-weight:800;font-size:2rem;line-height:1}
+  .seal .sl{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+  .guarantee-card h3{font-size:1.3rem;font-weight:800;margin-bottom:8px}
+
+  /* FAQ */
+  .faq{max-width:760px;margin:0 auto;display:grid;gap:12px}
+  .qa{background:#fff;border:1px solid var(--border);border-radius:14px;overflow:hidden;transition:box-shadow .15s}
+  .qa.open{box-shadow:var(--shadow-md)}
+  .qa button{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;padding:20px 22px;
+    font-family:'Poppins';font-weight:600;font-size:1.02rem;color:var(--ink);
+    display:flex;justify-content:space-between;align-items:center;gap:16px;
+  }
+  .qa .plus{flex-shrink:0;width:26px;height:26px;border-radius:50%;background:var(--blue-100);color:var(--blue);display:flex;align-items:center;justify-content:center;transition:transform .2s}
+  .qa.open .plus{transform:rotate(45deg)}
+  .qa .ans{max-height:0;overflow:hidden;transition:max-height .25s ease;padding:0 22px}
+  .qa .ans p{padding-bottom:20px;color:var(--ink-2);font-size:.98rem}
+
+  /* Final CTA */
+  .final{background:linear-gradient(135deg,var(--navy) 0%,var(--blue) 100%);color:#fff;text-align:center}
+  .final h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;margin-bottom:16px;color:#fff}
+  .final p{font-size:1.14rem;opacity:.92;max-width:640px;margin:0 auto 30px}
+  .final .cta-note{color:rgba(255,255,255,.85)}
+
+  /* Footer */
+  footer{background:#0f172a;color:#94a3b8;text-align:center;padding:34px 20px;font-size:.85rem}
+  footer strong{color:#e2e8f0}
+
+  /* Sticky mobile CTA */
+  .sticky-cta{
+    position:fixed;bottom:0;left:0;right:0;z-index:50;display:none;
+    background:#fff;border-top:1px solid var(--border);padding:12px 16px;box-shadow:0 -6px 20px rgba(0,0,0,.08);
+  }
+  .sticky-cta .btn{width:100%}
+
+  /* ===== Hero image ===== */
+  .hero-img{position:relative;z-index:2;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);background:#fff}
+  .hero-img img{width:100%;height:auto;display:block}
+
+  /* ===== Carrossel de imagens (Veja por dentro / Prova social) ===== */
+  .inside-carousel{
+    overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;
+    scrollbar-width:none;-ms-overflow-style:none;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 4%,#000 96%,transparent 100%);
+            mask-image:linear-gradient(90deg,transparent 0,#000 4%,#000 96%,transparent 100%);
+  }
+  .inside-carousel::-webkit-scrollbar{display:none}
+  .inside-track{display:flex;gap:20px;width:max-content;padding:8px 4px 14px}
+  .inside-slide{
+    flex:0 0 auto;width:250px;background:#fff;border:1px solid var(--border);
+    border-radius:18px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;
+  }
+  .inside-slide .lbl{
+    font-size:.72rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--blue);background:var(--blue-100);padding:10px 14px;text-align:center;
+  }
+  .inside-slide img{width:100%;height:auto;display:block;background:#f1f5f9}
+  .inside-slide .cap{font-weight:700;font-size:.92rem;text-align:center;padding:12px 14px 16px}
+  .inside-hint{text-align:center;font-size:.85rem;color:var(--ink-2);margin-top:14px}
+  /* Prova social — placeholders discretos */
+  .proof-tile{
+    flex:0 0 auto;width:250px;height:320px;border-radius:18px;
+    background:linear-gradient(135deg,#eef2f7 0%,#e2e8f0 100%);
+    border:1px solid var(--border);display:flex;flex-direction:column;
+    align-items:center;justify-content:center;gap:12px;color:#94a3b8;filter:saturate(.7);
+  }
+  .proof-tile svg{width:34px;height:34px}
+  .proof-tile span{font-size:.85rem;font-weight:600}
+  @media(prefers-reduced-motion:reduce){.inside-carousel{scroll-behavior:auto}}
+
+  /* Responsive */
+  @media(max-width:940px){
+    .g-4{grid-template-columns:repeat(2,1fr)}
+    .hero-grid{grid-template-columns:1fr;gap:40px}
+    .mockup{max-width:440px;margin:0 auto}
+  }
+  @media(max-width:720px){
+    section{padding:52px 0}
+    .g-3{grid-template-columns:1fr}
+    .g-2{grid-template-columns:1fr}
+    .price-grid{grid-template-columns:1fr}
+    .price.feat{transform:none}
+    .guarantee-card{flex-direction:column;text-align:center}
+    .flow-arrow{transform:rotate(90deg)}
+    .flow-step{min-width:100%}
+    .demo-row{flex-direction:column;gap:10px}
+    .demo-row .dl{min-width:auto;align-self:flex-start}
+    .sticky-cta{display:block}
+    body{padding-bottom:76px}
+    .offer-foot{flex-direction:column;gap:10px}
+  }
+  @media(max-width:460px){
+    .g-4{grid-template-columns:1fr}
+    .hero h1{font-size:2rem}
+  }
+</style>
+</head>
+<body>
+
+<!-- 1. URGÊNCIA -->
+<div class="urgency">
+  <div class="wrap">
+    <span class="tag">ENEM 2026</span>
+    <span>Oferta de reta final para o Enem 2026</span>
+  </div>
+</div>
+
+<!-- 2. HERO -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">📚 Redação em Blocos Enem</span>
+      <h1><span class="hl">+250 recursos prontos</span> para redação Enem: temas, repertórios, modelos e estruturas para parar de escrever do zero.</h1>
+      <p class="sub">Uma biblioteca prática com temas prováveis, repertórios coringa, introduções, teses, argumentos, intervenções e checklists para estudar, ensinar ou corrigir redações no modelo Enem.</p>
+      <div class="badges">
+        <span class="pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Acesso imediato</span>
+        <span class="pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Pagamento único</span>
+        <span class="pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Garantia de 15 dias</span>
+      </div>
+      <a href="#oferta" class="btn btn-primary btn-lg">Quero acessar os +250 recursos agora</a>
+      <p class="hero-cta-note">Material digital · Funciona para estudo, aula, treino e correção</p>
+    </div>
+
+    <div class="mockup">
+      <div class="mock-glow"></div>
+      <div class="hero-img">
+        <img src="assets/hero-mockup.jpg" width="1456" height="1104" alt="Redação em Blocos Enem: biblioteca com +250 recursos de redação em notebook e celular" />
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- VEJA POR DENTRO -->
+<section class="sec-alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Por dentro</span>
+      <h2>Veja o Redação em Blocos por dentro</h2>
+      <p>Uma biblioteca prática de redação organizada por blocos: tema, tese, repertório, argumento, intervenção e revisão.</p>
+    </div>
+    <div class="inside-carousel" data-autoscroll>
+      <div class="inside-track">
+        <article class="inside-slide">
+          <span class="lbl">50 temas prováveis</span>
+          <img src="assets/inside-temas.jpg" loading="lazy" alt="Tela de tema provável do Redação em Blocos Enem">
+          <span class="cap">Temas prováveis</span>
+        </article>
+        <article class="inside-slide">
+          <span class="lbl">100 repertórios coringa</span>
+          <img src="assets/inside-repertorios.jpg" loading="lazy" alt="Tela de repertório coringa do Redação em Blocos Enem">
+          <span class="cap">Repertórios coringa</span>
+        </article>
+        <article class="inside-slide">
+          <span class="lbl">20 introduções modelo</span>
+          <img src="assets/inside-introducoes.jpg" loading="lazy" alt="Tela de introdução modelo do Redação em Blocos Enem">
+          <span class="cap">Introduções modelo</span>
+        </article>
+        <article class="inside-slide">
+          <span class="lbl">30 estruturas de desenvolvimento</span>
+          <img src="assets/inside-desenvolvimento.jpg" loading="lazy" alt="Tela de argumento/desenvolvimento do Redação em Blocos Enem">
+          <span class="cap">Argumentos e desenvolvimento</span>
+        </article>
+        <article class="inside-slide">
+          <span class="lbl">30 propostas de intervenção</span>
+          <img src="assets/inside-intervencoes.jpg" loading="lazy" alt="Tela de proposta de intervenção do Redação em Blocos Enem">
+          <span class="cap">Propostas de intervenção</span>
+        </article>
+      </div>
+    </div>
+    <p class="inside-hint">Arraste para o lado para ver mais telas do material →</p>
+  </div>
+</section>
+
+<!-- MECANISMO COMPACTO -->
+<section class="method">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow" style="background:#fff">O método</span>
+      <h2>O método é simples: montar por blocos</h2>
+      <p>Em vez de começar uma redação inteira do zero, você usa blocos prontos para estruturar cada parte do texto com mais direção.</p>
+    </div>
+    <div class="flow">
+      <div class="flow-step"><span class="fn">1</span><span class="fl">Tema</span></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><span class="fn">2</span><span class="fl">Tese</span></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><span class="fn">3</span><span class="fl">Introdução</span></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><span class="fn">4</span><span class="fl">Repertório</span></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><span class="fn">5</span><span class="fl">Argumento</span></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><span class="fn">6</span><span class="fl">Intervenção</span></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><span class="fn">7</span><span class="fl">Revisão</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- DOR REDUZIDA -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Reconhece?</span>
+      <h2>Onde a redação costuma travar</h2>
+      <p>O material foi criado para resolver os pontos em que alunos e professores mais perdem tempo.</p>
+    </div>
+    <div class="grid g-3">
+      <div class="card pain"><h4>Começo travado</h4><p>O tema aparece, mas a primeira linha não sai.</p></div>
+      <div class="card pain"><h4>Repertório solto</h4><p>A pessoa lembra uma citação ou referência, mas não sabe encaixar no argumento.</p></div>
+      <div class="card pain"><h4>Intervenção incompleta</h4><p>Falta agente, ação, meio, finalidade ou detalhamento na proposta final.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. TUDO QUE VOCÊ RECEBE -->
+<section class="sec-alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Entrega imediata</span>
+      <h2>Tudo que você acessa imediatamente</h2>
+      <p>+250 recursos prontos para montar, treinar, ensinar e revisar redações no modelo Enem.</p>
+    </div>
+    <div class="grid g-4">
+      <div class="card"><div class="num">50</div><h4>Temas prováveis</h4><p class="muted">Separados por eixos recorrentes.</p></div>
+      <div class="card"><div class="num">100</div><h4>Repertórios coringa</h4><p class="muted">Referências adaptáveis para vários temas.</p></div>
+      <div class="card"><div class="num">20</div><h4>Introduções modelo</h4><p class="muted">Estruturas para começar sem travar.</p></div>
+      <div class="card"><div class="num">20</div><h4>Teses adaptáveis</h4><p class="muted">Posicionamentos prontos para ajustar ao tema.</p></div>
+      <div class="card"><div class="num">30</div><h4>Estruturas de desenvolvimento</h4><p class="muted">Caminhos de argumentação.</p></div>
+      <div class="card"><div class="num">30</div><h4>Propostas de intervenção</h4><p class="muted">Modelos completos no padrão Enem.</p></div>
+      <div class="card"><div class="num" style="font-size:1.5rem">🔗</div><h4>Banco de conectivos</h4><p class="muted">Organizados por função textual.</p></div>
+      <div class="card"><div class="num" style="font-size:1.5rem">✓</div><h4>Checklists de revisão</h4><p class="muted">Para aluno e professor.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. BÔNUS -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow" style="color:var(--green);background:#dcfce7">🎁 Bônus</span>
+      <h2>Bônus exclusivos para usar o material com mais estratégia</h2>
+      <p>Além dos +250 recursos, você recebe ferramentas para transformar o material em treino, aula e revisão.</p>
+    </div>
+    <div class="grid g-3">
+      <div class="card" style="border-top:4px solid var(--gold)"><span class="dash-tag" style="color:#3a2c00;background:#fef3c7;margin-bottom:12px;display:inline-block">Bônus 1</span><h4>Plano de Treino de 30 Dias</h4><p class="muted">Para saber como usar os recursos em uma rotina prática até a prova.</p></div>
+      <div class="card" style="border-top:4px solid var(--gold)"><span class="dash-tag" style="color:#3a2c00;background:#fef3c7;margin-bottom:12px;display:inline-block">Bônus 2</span><h4>Checklist Final Antes de Entregar</h4><p class="muted">Para revisar tese, repertório, desenvolvimento, coesão e intervenção.</p></div>
+      <div class="card" style="border-top:4px solid var(--gold)"><span class="dash-tag" style="color:#3a2c00;background:#fef3c7;margin-bottom:12px;display:inline-block">Bônus 3</span><h4>Guia de Adaptação de Repertórios</h4><p class="muted">Para usar o mesmo repertório em temas diferentes sem parecer forçado.</p></div>
+      <div class="card" style="border-top:4px solid var(--gold)"><span class="dash-tag" style="color:#3a2c00;background:#fef3c7;margin-bottom:12px;display:inline-block">Bônus 4</span><h4>Ficha de Correção Rápida para Professores</h4><p class="muted">Para orientar devolutivas, mentorias ou correções com mais clareza.</p></div>
+      <div class="card" style="border-top:4px solid var(--gold)"><span class="dash-tag" style="color:#3a2c00;background:#fef3c7;margin-bottom:12px;display:inline-block">Bônus 5</span><h4>Banco de Frases de Transição</h4><p class="muted">Para melhorar a fluidez entre introdução, desenvolvimento e conclusão.</p></div>
+      <div class="card" style="border-top:4px solid var(--green);background:#f0fdf4;display:flex;flex-direction:column;justify-content:center"><h4 style="color:#166534">5 bônus inclusos no Acesso Completo</h4><p class="muted">Transforme a biblioteca em rotina, aula e revisão.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. ALUNO / PROFESSOR -->
+<section class="sec-alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Para os dois lados</span>
+      <h2>Feito para quem escreve — e para quem ensina redação</h2>
+      <p>O mesmo material pode ser usado para estudo individual, aula, reforço, mentoria e correção.</p>
+    </div>
+    <div class="grid g-2">
+      <div class="card ap-card ap-student">
+        <h3>🎓 Se você é estudante</h3>
+        <ul class="ap-list">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Treine com temas prontos antes da prova.</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Use repertórios sem depender de inspiração.</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Destrave introdução, tese e desenvolvimento.</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Feche a intervenção com mais segurança.</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Revise antes de entregar.</li>
+        </ul>
+      </div>
+      <div class="card ap-card ap-teacher">
+        <h3>🧑‍🏫 Se você é professor</h3>
+        <ul class="ap-list">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Use temas como propostas de aula.</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Transforme repertórios em explicações e exercícios.</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Mostre estruturas prontas aos alunos.</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Use checklists em correções e mentorias.</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Tenha material pronto para semanas de treino.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12. DEMONSTRAÇÃO -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Na prática</span>
+      <h2>Veja como um tema vira redação em blocos</h2>
+      <p>Em poucos minutos, um tema deixa de ser uma folha em branco e vira uma estrutura com tese, repertório, argumento e intervenção.</p>
+    </div>
+    <div class="demo">
+      <div class="demo-row"><span class="dl">Tema</span><span class="dt">Os desafios do uso da tecnologia na educação brasileira.</span></div>
+      <div class="demo-row"><span class="dl">Tese possível</span><span class="dt">A desigualdade de acesso e a falta de preparo pedagógico dificultam o uso eficiente da tecnologia na educação.</span></div>
+      <div class="demo-row"><span class="dl">Repertório</span><span class="dt">Inclusão digital, desigualdade social, educação pública, Marco Civil da Internet, Constituição Federal.</span></div>
+      <div class="demo-row arg"><span class="dl">Argumento 1</span><span class="dt">Acesso desigual à tecnologia.</span></div>
+      <div class="demo-row arg"><span class="dl">Argumento 2</span><span class="dt">Falta de formação para uso pedagógico.</span></div>
+      <div class="demo-row interv"><span class="dl">Intervenção</span><span class="dt">Ministério da Educação + formação docente + investimento em infraestrutura digital + finalidade educacional.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 13. PROVA SOCIAL -->
+<section class="sec-alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Prova social</span>
+      <h2>O que estão dizendo</h2>
+      <p>Estudantes e professores que usam materiais prontos para treinar redação com mais direção.</p>
+    </div>
+    <div class="grid g-3">
+      <div class="card quote">
+        <span class="ph-flag">Placeholder editável</span>
+        <div class="stars">★★★★★</div>
+        <p class="qt">[Substituir por depoimento real de estudante]</p>
+        <div class="who"><span class="avatar">E</span><div><div class="nm">Estudante</div><div class="rl">Aluno(a) do Enem</div></div></div>
+      </div>
+      <div class="card quote">
+        <span class="ph-flag">Placeholder editável</span>
+        <div class="stars">★★★★★</div>
+        <p class="qt">[Substituir por depoimento real de professor]</p>
+        <div class="who"><span class="avatar">P</span><div><div class="nm">Professor(a)</div><div class="rl">Redação Enem</div></div></div>
+      </div>
+      <div class="card quote">
+        <span class="ph-flag">Placeholder editável</span>
+        <div class="stars">★★★★★</div>
+        <p class="qt">[Substituir por print real de comprador]</p>
+        <div class="who"><span class="avatar">C</span><div><div class="nm">Comprador(a)</div><div class="rl">Acesso Completo</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 14. OFERTA -->
+<section class="offer" id="oferta">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow" style="background:rgba(255,255,255,.15);color:#fff">Oferta</span>
+      <h2>Escolha seu acesso</h2>
+      <p>Acesse o Redação em Blocos Enem hoje e tenha uma biblioteca pronta para treinar, ensinar e revisar redações até a prova.</p>
+    </div>
+    <div class="price-grid">
+      <!-- Básico -->
+      <div class="price">
+        <h3>Acesso Básico</h3>
+        <p class="psub">+250 recursos prontos de redação Enem</p>
+        <div class="amount"><small>R$</small>19,90</div>
+        <div class="pay-once">Pagamento único</div>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 50 temas prováveis</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 100 repertórios coringa</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 20 introduções modelo</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 20 teses adaptáveis</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 30 estruturas de desenvolvimento</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 30 propostas de intervenção</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Banco de conectivos</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Checklists de revisão</li>
+        </ul>
+        <!-- TODO: trocar href pelo link real de checkout do Acesso Básico -->
+        <a href="#oferta" class="btn btn-outline btn-block" data-checkout="basico">Quero o acesso básico</a>
+      </div>
+      <!-- Completo -->
+      <div class="price feat">
+        <span class="ribbon">⭐ Mais escolhido</span>
+        <h3>Acesso Completo</h3>
+        <p class="psub">+250 recursos + bônus estratégicos</p>
+        <div class="amount"><small>R$</small>37,90</div>
+        <div class="pay-once">Pagamento único</div>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> <strong>Tudo do Acesso Básico</strong></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Plano de Treino de 30 Dias</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Checklist Final Antes de Entregar</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Guia de Adaptação de Repertórios</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Ficha de Correção Rápida para Professores</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Banco de Frases de Transição</li>
+        </ul>
+        <p class="feat-note">Mais escolhido por quem quer usar o material com rotina, estratégia e revisão.</p>
+        <!-- TODO: trocar href pelo link real de checkout do Acesso Completo -->
+        <a href="#oferta" class="btn btn-gold btn-block" data-checkout="completo">Quero o acesso completo</a>
+      </div>
+    </div>
+    <div class="offer-foot">
+      <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Acesso imediato</span>
+      <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Pagamento seguro</span>
+      <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg> Garantia de 15 dias</span>
+    </div>
+  </div>
+</section>
+
+<!-- 15. GARANTIA -->
+<section>
+  <div class="wrap">
+    <div class="guarantee-card">
+      <div class="seal"><span class="sd">15</span><span class="sl">dias de garantia</span></div>
+      <div>
+        <h3>Compra sem risco</h3>
+        <p style="color:var(--ink-2);margin-bottom:8px">Você tem 15 dias para acessar, testar e decidir se o material faz sentido para seus estudos, aulas ou correções.</p>
+        <p style="color:var(--ink-2)"><strong>Se não achar útil, é só pedir reembolso dentro do prazo. Sem burocracia.</strong></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 16. FAQ -->
+<section class="sec-alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Dúvidas</span>
+      <h2>Ainda tem alguma dúvida?</h2>
+      <p>Respondemos as perguntas mais comuns sobre o Redação em Blocos Enem.</p>
+    </div>
+    <div class="faq" id="faq">
+      <div class="qa"><button>Isso é redação pronta para copiar?<span class="plus">+</span></button><div class="ans"><p>Não. São temas, modelos, repertórios e estruturas adaptáveis para treinar, ensinar e montar redações com mais direção.</p></div></div>
+      <div class="qa"><button>Serve para quem está começando do zero?<span class="plus">+</span></button><div class="ans"><p>Sim. O material ajuda a reduzir a trava inicial e mostra caminhos práticos para construir a redação.</p></div></div>
+      <div class="qa"><button>Serve para professor de redação?<span class="plus">+</span></button><div class="ans"><p>Sim. Professores podem usar em aulas, mentorias, reforços, atividades e correções.</p></div></div>
+      <div class="qa"><button>Os temas são garantidos?<span class="plus">+</span></button><div class="ans"><p>Não. São temas prováveis organizados por eixos recorrentes, não promessa de adivinhação.</p></div></div>
+      <div class="qa"><button>Como recebo o acesso?<span class="plus">+</span></button><div class="ans"><p>O acesso é digital e liberado após a compra.</p></div></div>
+      <div class="qa"><button>Funciona no celular?<span class="plus">+</span></button><div class="ans"><p>Sim. A página e o material são pensados para acesso em celular e computador.</p></div></div>
+      <div class="qa"><button>É PDF, app ou os dois?<span class="plus">+</span></button><div class="ans"><p>É material digital de acesso online. Havendo versão em PDF, o acesso será informado após a compra.</p></div></div>
+      <div class="qa"><button>Tem correção de redação inclusa?<span class="plus">+</span></button><div class="ans"><p>Não na versão inicial. O foco é entregar recursos prontos para treino, aula e revisão.</p></div></div>
+      <div class="qa"><button>Como funciona a garantia?<span class="plus">+</span></button><div class="ans"><p>Você tem 15 dias para testar. Se não achar útil, pode pedir reembolso dentro do prazo.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 17. CTA FINAL -->
+<section class="final">
+  <div class="wrap">
+    <h2>Sua próxima redação pode começar com mais direção</h2>
+    <p>Pare de escrever do zero. Acesse os +250 recursos prontos para treinar, ensinar e destravar redações do Enem.</p>
+    <a href="#oferta" class="btn btn-gold btn-lg">Quero acessar agora</a>
+    <span class="cta-note">Acesso imediato · Pagamento único · Garantia de 15 dias</span>
+  </div>
+</section>
+
+<footer>
+  <p><strong>Redação em Blocos Enem</strong> — Material digital de apoio a estudos e ensino.</p>
+  <p style="margin-top:8px">Temas prováveis organizados por eixos recorrentes, sem promessa de adivinhação. Recursos e estruturas adaptáveis, não redações prontas para copiar.</p>
+</footer>
+
+<!-- Sticky mobile CTA -->
+<div class="sticky-cta">
+  <a href="#oferta" class="btn btn-primary">Acessar os +250 recursos · a partir de R$19,90</a>
+</div>
+
+<script>
+  // ===== FAQ accordion =====
+  document.querySelectorAll('#faq .qa button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var qa = btn.parentElement;
+      var ans = qa.querySelector('.ans');
+      var isOpen = qa.classList.contains('open');
+      document.querySelectorAll('#faq .qa').forEach(function(o){
+        o.classList.remove('open');
+        o.querySelector('.ans').style.maxHeight = null;
+      });
+      if(!isOpen){
+        qa.classList.add('open');
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+      }
+    });
+  });
+
+</script>
+</body>
+</html>

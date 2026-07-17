@@ -1,0 +1,577 @@
+{
+  "temas": [
+    {
+      "id": "T01",
+      "titulo": "Impactos da inteligência artificial no mundo do trabalho",
+      "eixo": "Tecnologia e Trabalho",
+      "contexto": "A automação deixou de atingir só o trabalho braçal e passou a alcançar funções criativas, administrativas e técnicas, redesenhando profissões inteiras em poucos anos.",
+      "porque_pode_cair": "A IA já transforma profissões, exige novas habilidades e gera debate público sobre desigualdade, emprego e ética. É um tema com dados, legislação em discussão e impacto direto na vida do candidato.",
+      "palavras_chave": ["Tecnologia", "Trabalho", "IA", "Emprego", "Desigualdade", "Qualificação", "Futuro"],
+      "recortes": [
+        "Desigualdade de acesso à requalificação profissional",
+        "Automação e substituição de postos de trabalho",
+        "Ausência de regulamentação sobre uso de IA nas empresas",
+        "Concentração de renda nas mãos de quem detém a tecnologia"
+      ],
+      "teses_possiveis": [
+        "A ausência de políticas de requalificação profissional aprofunda a desigualdade diante do avanço da inteligência artificial.",
+        "O avanço da IA sem regulamentação transfere ganhos de produtividade para poucos e riscos para muitos."
+      ],
+      "repertorios_compativeis": ["R01", "R02", "R03", "R06", "R09"],
+      "introducoes_compativeis": ["I01", "I04", "I05"],
+      "argumentos_compativeis": ["A01", "A02", "A03", "A04", "A05"],
+      "intervencoes_compativeis": ["V01", "V02", "V05"],
+      "dica_de_abordagem": "Não caia no discurso \"a máquina vai dominar o mundo\". A banca premia quem discute acesso e preparo, não ficção científica. O vilão do texto é a desigualdade, não a tecnologia."
+    },
+    {
+      "id": "T02",
+      "titulo": "Desafios para o combate à desinformação no Brasil",
+      "eixo": "Mídia e Informação",
+      "contexto": "A circulação de conteúdo falso em redes e aplicativos de mensagem afeta saúde pública, eleições e confiança nas instituições, com velocidade maior que a da checagem.",
+      "porque_pode_cair": "É um tema com impacto democrático direto, farta base legal em discussão e conexão com temas anteriores da prova sobre manipulação de dados e comportamento na internet.",
+      "palavras_chave": ["Desinformação", "Fake news", "Redes sociais", "Democracia", "Educação midiática", "Algoritmo"],
+      "recortes": [
+        "Ausência de educação midiática na escola",
+        "Modelo de negócio das plataformas baseado em engajamento",
+        "Desinformação em saúde pública",
+        "Responsabilização das plataformas"
+      ],
+      "teses_possiveis": [
+        "A ausência de educação midiática na formação escolar torna o cidadão brasileiro vulnerável à desinformação.",
+        "O modelo de engajamento das plataformas digitais premia o conteúdo falso e fragiliza o debate público."
+      ],
+      "repertorios_compativeis": ["R01", "R03", "R06", "R08", "R09"],
+      "introducoes_compativeis": ["I02", "I03", "I04"],
+      "argumentos_compativeis": ["A01", "A04", "A05"],
+      "intervencoes_compativeis": ["V01", "V02", "V03"],
+      "dica_de_abordagem": "Fuja de exemplos político-partidários concretos. Discuta o mecanismo (algoritmo, engajamento, ausência de repertório crítico), não o lado."
+    },
+    {
+      "id": "T03",
+      "titulo": "Caminhos para enfrentar os efeitos das mudanças climáticas nas cidades brasileiras",
+      "eixo": "Meio Ambiente e Urbanização",
+      "contexto": "Enchentes, ondas de calor e deslizamentos atingem de forma desigual as cidades brasileiras, castigando primeiro quem mora em área de risco.",
+      "porque_pode_cair": "Une meio ambiente, urbanização e desigualdade social, o cruzamento preferido da banca. Tem dados oficiais, compromissos internacionais e episódios recentes.",
+      "palavras_chave": ["Clima", "Cidades", "Enchentes", "Área de risco", "Desigualdade ambiental", "Sustentabilidade"],
+      "recortes": [
+        "Racismo ambiental e ocupação de áreas de risco",
+        "Falta de planejamento urbano e drenagem",
+        "Ilhas de calor e ausência de arborização",
+        "Descompasso entre metas internacionais e ação local"
+      ],
+      "teses_possiveis": [
+        "A ausência de planejamento urbano faz com que os efeitos da crise climática atinjam primeiro a população mais pobre.",
+        "A desigualdade territorial transforma eventos climáticos previsíveis em tragédias sociais recorrentes."
+      ],
+      "repertorios_compativeis": ["R01", "R04", "R07", "R09"],
+      "introducoes_compativeis": ["I03", "I04"],
+      "argumentos_compativeis": ["A01", "A02", "A04", "A05"],
+      "intervencoes_compativeis": ["V02", "V03", "V04"],
+      "dica_de_abordagem": "O diferencial está em mostrar que o problema é social, não meteorológico. A chuva é igual para todos; o estrago não é."
+    },
+    {
+      "id": "T04",
+      "titulo": "Desafios para a garantia da saúde mental de adolescentes no Brasil",
+      "eixo": "Saúde",
+      "contexto": "Ansiedade, autolesão e sofrimento psíquico entre jovens crescem em um cenário de pressão por desempenho, uso intensivo de redes e rede pública de atendimento insuficiente.",
+      "porque_pode_cair": "Atinge diretamente o público da prova, tem política pública específica, base legal e conexão com tecnologia, escola e família.",
+      "palavras_chave": ["Saúde mental", "Adolescência", "Ansiedade", "Redes sociais", "SUS", "Escola"],
+      "recortes": [
+        "Escassez de atendimento psicológico na rede pública e na escola",
+        "Comparação social e pressão estética nas redes",
+        "Tabu familiar e demora na busca por ajuda",
+        "Pressão por desempenho escolar e vestibular"
+      ],
+      "teses_possiveis": [
+        "A escassez de suporte psicológico na escola pública faz com que o sofrimento do adolescente só seja notado quando já se tornou crise.",
+        "A cultura da comparação nas redes sociais, somada ao silêncio familiar, adoece o jovem brasileiro."
+      ],
+      "repertorios_compativeis": ["R01", "R03", "R06", "R09"],
+      "introducoes_compativeis": ["I03", "I04"],
+      "argumentos_compativeis": ["A01", "A04", "A05"],
+      "intervencoes_compativeis": ["V01", "V03", "V05"],
+      "dica_de_abordagem": "Cuidado com o tom dramático. A banca quer análise social, não desabafo. Ancore em escola e rede pública, não só em \"as redes sociais são ruins\"."
+    },
+    {
+      "id": "T05",
+      "titulo": "Caminhos para a valorização do professor da educação básica",
+      "eixo": "Educação",
+      "contexto": "Baixos salários, ausência de plano de carreira efetivo e adoecimento levam à falta de professores em áreas críticas e à queda de procura pelas licenciaturas.",
+      "porque_pode_cair": "É estrutural, tem lei específica, dados oficiais e conecta com todos os outros temas de educação. Nunca sai da mesa.",
+      "palavras_chave": ["Professor", "Educação básica", "Valorização", "Piso salarial", "Formação", "Licenciatura"],
+      "recortes": [
+        "Descumprimento do piso salarial nacional",
+        "Falta de formação continuada",
+        "Adoecimento e violência na escola",
+        "Desprestígio social da carreira docente"
+      ],
+      "teses_possiveis": [
+        "A desvalorização salarial e simbólica do professor compromete a qualidade da educação básica brasileira.",
+        "Sem formação continuada e condições de trabalho, a escola pública perde justamente quem a sustenta."
+      ],
+      "repertorios_compativeis": ["R01", "R05", "R07", "R09"],
+      "introducoes_compativeis": ["I01", "I02", "I04"],
+      "argumentos_compativeis": ["A01", "A02", "A03", "A05"],
+      "intervencoes_compativeis": ["V02", "V04", "V05"],
+      "dica_de_abordagem": "Não escreva uma homenagem. Valorização é orçamento, carreira e formação, não elogio."
+    },
+    {
+      "id": "T06",
+      "titulo": "O envelhecimento da população e os desafios do cuidado no Brasil",
+      "eixo": "Saúde e Direitos",
+      "contexto": "O Brasil envelhece em ritmo acelerado sem ter estruturado política de cuidado, sobrecarregando famílias e, dentro delas, sobretudo as mulheres.",
+      "porque_pode_cair": "Cruza demografia, direitos, trabalho invisível e saúde pública. Tem lei própria e dados oficiais robustos.",
+      "palavras_chave": ["Envelhecimento", "Idoso", "Cuidado", "Família", "Direitos", "Trabalho invisível"],
+      "recortes": [
+        "Sobrecarga do trabalho de cuidado sobre as mulheres",
+        "Violência e negligência contra a pessoa idosa",
+        "Ausência de política nacional de cuidado",
+        "Cidades não adaptadas ao idoso"
+      ],
+      "teses_possiveis": [
+        "A ausência de uma política pública de cuidado transfere para a família uma responsabilidade que deveria ser coletiva.",
+        "O envelhecimento acelerado da população brasileira encontra um país despreparado para garantir dignidade à pessoa idosa."
+      ],
+      "repertorios_compativeis": ["R01", "R04", "R09", "R10"],
+      "introducoes_compativeis": ["I01", "I03", "I04"],
+      "argumentos_compativeis": ["A01", "A03", "A04", "A05"],
+      "intervencoes_compativeis": ["V02", "V04", "V05"],
+      "dica_de_abordagem": "O ângulo forte é o cuidado como questão pública, e não como dever moral da família. Isso separa a redação mediana da nota alta."
+    },
+    {
+      "id": "T07",
+      "titulo": "Desafios da mobilidade urbana nas metrópoles brasileiras",
+      "eixo": "Urbanização",
+      "contexto": "Deslocamentos longos, transporte público caro e precário e prioridade histórica ao carro individual roubam horas de vida de quem mora na periferia.",
+      "porque_pode_cair": "É um tema clássico com dados abundantes, forte marca de desigualdade territorial e ligação direta com clima e trabalho.",
+      "palavras_chave": ["Mobilidade", "Transporte público", "Periferia", "Cidade", "Desigualdade", "Trânsito"],
+      "recortes": [
+        "Tempo de deslocamento como marcador de desigualdade",
+        "Prioridade ao transporte individual sobre o coletivo",
+        "Falta de acessibilidade para pessoas com deficiência",
+        "Tarifa como barreira ao direito à cidade"
+      ],
+      "teses_possiveis": [
+        "A prioridade histórica ao transporte individual transforma o direito de circular pela cidade em privilégio.",
+        "A precariedade do transporte público retira da população periférica tempo, saúde e oportunidade."
+      ],
+      "repertorios_compativeis": ["R01", "R04", "R07", "R09"],
+      "introducoes_compativeis": ["I01", "I04"],
+      "argumentos_compativeis": ["A01", "A02", "A04", "A05"],
+      "intervencoes_compativeis": ["V02", "V03", "V04"],
+      "dica_de_abordagem": "Use o conceito de direito à cidade. Ele eleva o texto na hora e conecta com Milton Santos sem esforço."
+    },
+    {
+      "id": "T08",
+      "titulo": "A precarização do trabalho por aplicativos no Brasil",
+      "eixo": "Trabalho",
+      "contexto": "Milhões de brasileiros trabalham por plataformas digitais sem vínculo, previdência ou proteção, sob gestão algorítmica que define ganhos e punições.",
+      "porque_pode_cair": "Tema contemporâneo, presente no cotidiano do candidato, com debate legislativo em curso e ligação direta com tecnologia e direitos.",
+      "palavras_chave": ["Uberização", "Aplicativos", "Precarização", "Direitos trabalhistas", "Algoritmo", "Autonomia"],
+      "recortes": [
+        "Falsa autonomia e ausência de proteção social",
+        "Gestão algorítmica sem transparência",
+        "Jornadas exaustivas para manter renda mínima",
+        "Vazio regulatório"
+      ],
+      "teses_possiveis": [
+        "A promessa de autonomia no trabalho por aplicativo esconde a retirada de direitos historicamente conquistados.",
+        "A ausência de regulamentação das plataformas digitais submete o trabalhador brasileiro a um algoritmo sem rosto e sem recurso."
+      ],
+      "repertorios_compativeis": ["R01", "R02", "R03", "R08", "R09"],
+      "introducoes_compativeis": ["I01", "I04", "I05"],
+      "argumentos_compativeis": ["A01", "A02", "A03", "A04", "A05"],
+      "intervencoes_compativeis": ["V02", "V04", "V05"],
+      "dica_de_abordagem": "A expressão \"falsa autonomia\" é o coração do tema. Quem escreve isso na tese já sai na frente."
+    },
+    {
+      "id": "T09",
+      "titulo": "Caminhos para garantir a segurança alimentar no Brasil",
+      "eixo": "Direitos e Saúde",
+      "contexto": "Um dos maiores produtores de alimentos do mundo convive com famílias que não sabem se farão a próxima refeição, ao mesmo tempo em que enfrenta obesidade e má alimentação.",
+      "porque_pode_cair": "É o paradoxo brasileiro por excelência, tem base constitucional explícita, repertório clássico e dados oficiais.",
+      "palavras_chave": ["Fome", "Segurança alimentar", "Direito social", "Desigualdade", "Alimentação", "Renda"],
+      "recortes": [
+        "O paradoxo entre produção agrícola e fome",
+        "Desertos alimentares nas periferias",
+        "Alimentação escolar como política de proteção",
+        "Fome como consequência de renda, não de escassez"
+      ],
+      "teses_possiveis": [
+        "A fome no Brasil não decorre da falta de alimento, mas da desigualdade no acesso a ele.",
+        "A ausência de políticas contínuas de segurança alimentar transforma um problema de renda em tragédia sanitária."
+      ],
+      "repertorios_compativeis": ["R01", "R07", "R09", "R10"],
+      "introducoes_compativeis": ["I02", "I03", "I04"],
+      "argumentos_compativeis": ["A01", "A02", "A03", "A04", "A05"],
+      "intervencoes_compativeis": ["V02", "V03", "V04"],
+      "dica_de_abordagem": "Josué de Castro resolve este tema sozinho. A frase \"a fome é uma construção social, não um fenômeno natural\" é o eixo do texto inteiro."
+    },
+    {
+      "id": "T10",
+      "titulo": "Desafios para conter a evasão escolar no ensino médio brasileiro",
+      "eixo": "Educação",
+      "contexto": "Milhares de jovens abandonam a escola antes de concluir o ensino médio, pressionados por trabalho, gravidez, distância e desinteresse por um currículo que não dialoga com sua realidade.",
+      "porque_pode_cair": "É educação com recorte social e econômico, tem lei, dados e conexão direta com trabalho, renda e desigualdade.",
+      "palavras_chave": ["Evasão", "Ensino médio", "Juventude", "Escola pública", "Trabalho precoce", "Permanência"],
+      "recortes": [
+        "Necessidade de trabalhar para complementar a renda familiar",
+        "Currículo distante da realidade do estudante",
+        "Falta de transporte e infraestrutura escolar",
+        "Gravidez na adolescência e ausência de rede de apoio"
+      ],
+      "teses_possiveis": [
+        "A necessidade de trabalhar precocemente empurra o jovem brasileiro para fora da escola e o mantém preso à desigualdade.",
+        "Um currículo distante da realidade do estudante transforma a escola em obrigação, e não em caminho."
+      ],
+      "repertorios_compativeis": ["R01", "R05", "R07", "R09"],
+      "introducoes_compativeis": ["I01", "I03", "I04"],
+      "argumentos_compativeis": ["A01", "A02", "A04", "A05"],
+      "intervencoes_compativeis": ["V01", "V02", "V04"],
+      "dica_de_abordagem": "Evasão não é preguiça. Quem escreve \"falta de interesse do aluno\" perde a Competência 2 e a 5 juntas. O aluno não sai, ele é empurrado."
+    }
+  ],
+  "repertorios": [
+    {
+      "id": "R01",
+      "nome": "Constituição Federal de 1988",
+      "tipo": "Lei",
+      "explicacao": "A Carta Magna brasileira estabelece a dignidade da pessoa humana como fundamento da República e define educação, saúde, trabalho, moradia e alimentação como direitos sociais de todos.",
+      "como_usar": "Serve como parâmetro de contraste. Você cita o direito garantido no papel e mostra a distância entre a norma e a realidade. Funciona em praticamente qualquer tema social.",
+      "conexoes": [
+        "Direitos sociais previstos no artigo 6º",
+        "Dignidade da pessoa humana como fundamento",
+        "Dever do Estado e da sociedade",
+        "Contraste entre texto legal e prática"
+      ],
+      "citacao_chave": "Artigo 6º — são direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia e a assistência aos desamparados.",
+      "frase_de_aplicacao": "Embora a Constituição Federal de 1988 assegure (direito) como dever do Estado, (problema) revela o abismo entre a garantia formal e a experiência concreta do cidadão.",
+      "temas_compativeis": ["T01", "T02", "T03", "T04", "T05", "T06", "T07", "T08", "T09", "T10"],
+      "cuidado_de_uso": "É o repertório mais usado do país. Sozinho, não impressiona. Só rende quando você indica o artigo ou o direito específico e faz o contraste com o problema. Citar \"a Constituição garante direitos\" é repertório morto."
+    },
+    {
+      "id": "R02",
+      "nome": "Tempos Modernos (Charles Chaplin, 1936)",
+      "tipo": "Filme",
+      "explicacao": "Mostra a mecanização do trabalho na era industrial e a desumanização do trabalhador, engolido pela engrenagem que deveria servi-lo.",
+      "como_usar": "Ponte histórica. Você mostra que a tensão entre tecnologia e trabalho não nasceu agora, apenas mudou de forma: da esteira para o algoritmo.",
+      "conexoes": [
+        "Precarização das relações de trabalho",
+        "Desumanização e produtividade",
+        "Avanço tecnológico sem proteção social",
+        "Rotina exaustiva e adoecimento"
+      ],
+      "citacao_chave": "O operário engolido pela engrenagem da fábrica é a imagem do trabalhador reduzido a peça do sistema.",
+      "frase_de_aplicacao": "Assim como em Tempos Modernos, de Charles Chaplin, o trabalhador contemporâneo continua a ser moldado pela máquina, ainda que a engrenagem hoje se chame algoritmo.",
+      "temas_compativeis": ["T01", "T08"],
+      "cuidado_de_uso": "Não conte o enredo. Duas linhas de análise valem mais que dez de sinopse. E não diga que o filme \"previu\" a IA: analogia sim, profecia não."
+    },
+    {
+      "id": "R03",
+      "nome": "Zygmunt Bauman — Modernidade Líquida",
+      "tipo": "Sociólogo / Conceito",
+      "explicacao": "Bauman descreve a sociedade contemporânea como líquida: relações, vínculos e certezas se dissolvem antes de ganhar forma estável, gerando insegurança permanente.",
+      "como_usar": "Explica fragilidade de vínculos, imediatismo e insegurança. Rende em tecnologia, trabalho, saúde mental e relações sociais.",
+      "conexoes": [
+        "Vínculos frágeis e descartáveis",
+        "Insegurança e instabilidade permanente",
+        "Consumo e imediatismo",
+        "Perda de referências coletivas"
+      ],
+      "citacao_chave": "Na modernidade líquida, nada é feito para durar, nem os laços entre as pessoas.",
+      "frase_de_aplicacao": "Como analisa Zygmunt Bauman ao descrever a modernidade líquida, os vínculos contemporâneos se dissolvem antes de se consolidar, o que ajuda a compreender (problema).",
+      "temas_compativeis": ["T01", "T02", "T04", "T08"],
+      "cuidado_de_uso": "Bauman virou muleta. Só use se a análise de liquidez explicar de fato o seu argumento. Encaixar \"vivemos na modernidade líquida\" em tema de mobilidade urbana é repertório forçado, e a banca percebe."
+    },
+    {
+      "id": "R04",
+      "nome": "Milton Santos — O Espaço do Cidadão",
+      "tipo": "Geógrafo",
+      "explicacao": "Milton Santos mostra que no Brasil a cidadania varia conforme o lugar onde a pessoa mora: o território define quanto direito ela consegue exercer.",
+      "como_usar": "É o repertório definitivo para desigualdade territorial. Sempre que o tema envolver cidade, periferia, acesso ou infraestrutura, ele encaixa com precisão.",
+      "conexoes": [
+        "Cidadania desigual conforme o território",
+        "Periferia e ausência do Estado",
+        "Direito à cidade",
+        "Desigualdade espacial no Brasil"
+      ],
+      "citacao_chave": "No Brasil, o lugar onde se mora determina o grau de cidadania que se pode exercer.",
+      "frase_de_aplicacao": "Conforme aponta Milton Santos em O Espaço do Cidadão, o território brasileiro distribui direitos de forma desigual, o que explica por que (problema) atinge sobretudo a população periférica.",
+      "temas_compativeis": ["T03", "T06", "T07", "T09"],
+      "cuidado_de_uso": "Não transforme em frase genérica sobre desigualdade. A força dele é geográfica: precisa haver lugar no seu argumento."
+    },
+    {
+      "id": "R05",
+      "nome": "Paulo Freire — Pedagogia da Autonomia",
+      "tipo": "Educador",
+      "explicacao": "Freire defende que ensinar não é transferir conteúdo, mas criar condições para que o estudante construa conhecimento a partir da própria realidade.",
+      "como_usar": "Rende em qualquer tema de educação, sobretudo quando o problema é distância entre escola e vida real do aluno.",
+      "conexoes": [
+        "Educação como prática de liberdade",
+        "Currículo distante da realidade do estudante",
+        "Papel do professor como mediador",
+        "Evasão e desinteresse escolar"
+      ],
+      "citacao_chave": "Ensinar não é transferir conhecimento, mas criar as possibilidades para a sua produção.",
+      "frase_de_aplicacao": "Segundo Paulo Freire, em Pedagogia da Autonomia, ensinar exige criar possibilidades para a construção do conhecimento, princípio ignorado quando (problema).",
+      "temas_compativeis": ["T05", "T10"],
+      "cuidado_de_uso": "Evite o Freire decorativo, aquele que aparece na introdução e some. Ele precisa sustentar o argumento até a intervenção."
+    },
+    {
+      "id": "R06",
+      "nome": "Black Mirror",
+      "tipo": "Série",
+      "explicacao": "A série constrói cenários em que a tecnologia, sem limites éticos, amplifica o pior das relações humanas: vigilância, validação social, exclusão algorítmica.",
+      "como_usar": "Ilustra consequências extremas do uso acrítico da tecnologia. Bom para tecnologia, redes e saúde mental.",
+      "conexoes": [
+        "Vigilância e privacidade",
+        "Validação social e adoecimento",
+        "Tecnologia sem limite ético",
+        "Exclusão por sistemas automatizados"
+      ],
+      "citacao_chave": "Os episódios funcionam como espelho: mostram não o que a tecnologia é, mas o que fazemos com ela.",
+      "frase_de_aplicacao": "A série Black Mirror ilustra como a tecnologia sem parâmetros éticos deixa de ser ferramenta e passa a moldar comportamentos, cenário que se aproxima de (problema).",
+      "temas_compativeis": ["T01", "T02", "T04"],
+      "cuidado_de_uso": "Repertório de apoio, não de base. É ficção: use para ilustrar, e ancore o argumento em lei ou dado. Não cite episódio pelo nome achando que a banca assistiu."
+    },
+    {
+      "id": "R07",
+      "nome": "Agenda 2030 e os Objetivos de Desenvolvimento Sustentável (ONU)",
+      "tipo": "Documento / Compromisso internacional",
+      "explicacao": "Pacto firmado por países membros da ONU, incluindo o Brasil, com 17 objetivos globais em educação, saúde, trabalho, fome, clima e desigualdade, a serem cumpridos até 2030.",
+      "como_usar": "Coloca o problema em escala internacional e mostra descompasso entre compromisso assumido e realidade nacional. Encaixa em quase todo tema social.",
+      "conexoes": [
+        "Compromisso internacional versus prática nacional",
+        "Desenvolvimento sustentável",
+        "Metas de educação, fome, saúde e clima",
+        "Responsabilidade do Estado brasileiro"
+      ],
+      "citacao_chave": "A Agenda 2030 estabelece metas globais para erradicar a pobreza e garantir direitos até o fim da década.",
+      "frase_de_aplicacao": "Embora o Brasil seja signatário da Agenda 2030 da ONU, que prevê (meta), (problema) mostra o quanto o país se distancia do compromisso assumido.",
+      "temas_compativeis": ["T03", "T05", "T07", "T09", "T10"],
+      "cuidado_de_uso": "Cite o objetivo que interessa ao seu tema, não \"os 17 ODS\". Genérico não pontua."
+    },
+    {
+      "id": "R08",
+      "nome": "Hannah Arendt — a esfera pública e a ação",
+      "tipo": "Filósofa",
+      "explicacao": "Arendt defende que a política existe no espaço público de debate entre iguais, e que a destruição desse espaço, pela mentira ou pelo isolamento, corrói a própria vida em comum.",
+      "como_usar": "Poderoso em desinformação, democracia e trabalho, sobretudo para discutir a corrosão do debate público e a perda de voz do cidadão.",
+      "conexoes": [
+        "Espaço público e debate democrático",
+        "Mentira organizada e destruição do fato comum",
+        "Isolamento e perda de voz política",
+        "Cidadania ativa"
+      ],
+      "citacao_chave": "Quando todos mentem sobre tudo, o resultado não é a crença na mentira, mas a destruição do próprio senso de realidade.",
+      "frase_de_aplicacao": "Como advertiu Hannah Arendt, a corrosão do espaço público destrói a base comum sobre a qual a sociedade decide, dinâmica visível em (problema).",
+      "temas_compativeis": ["T02", "T08"],
+      "cuidado_de_uso": "Repertório de alto risco e alto retorno. Só use se você conseguir explicar a ideia em uma linha própria. Nome de filósofo sem ideia junto é enfeite."
+    },
+    {
+      "id": "R09",
+      "nome": "IBGE / PNAD Contínua",
+      "tipo": "Dado / Instituto de pesquisa",
+      "explicacao": "O IBGE produz as estatísticas oficiais do país sobre trabalho, renda, educação, moradia e desigualdade, sendo a fonte mais segura para sustentar afirmação social.",
+      "como_usar": "Dá lastro empírico ao argumento. Como você não terá o número exato na prova, use a fonte de forma qualitativa e honesta, sem inventar percentual.",
+      "conexoes": [
+        "Desigualdade de renda e acesso",
+        "Trabalho informal e desemprego",
+        "Diferenças regionais e raciais",
+        "Escolaridade e evasão"
+      ],
+      "citacao_chave": "Levantamentos do IBGE evidenciam que desigualdades de renda, região e escolaridade estruturam o acesso a direitos no Brasil.",
+      "frase_de_aplicacao": "Dados do IBGE evidenciam que (grupo) enfrenta condições significativamente piores de (acesso), o que confirma o caráter estrutural de (problema).",
+      "temas_compativeis": ["T01", "T02", "T03", "T04", "T05", "T06", "T07", "T08", "T09", "T10"],
+      "cuidado_de_uso": "Nunca invente número. Percentual errado quebra a credibilidade do texto inteiro. Use a formulação qualitativa acima: ela sustenta o argumento sem risco."
+    },
+    {
+      "id": "R10",
+      "nome": "Josué de Castro — Geografia da Fome",
+      "tipo": "Autor / Obra clássica",
+      "explicacao": "Josué de Castro demonstrou que a fome no Brasil não é fenômeno natural nem falta de comida, mas produto de escolhas políticas e econômicas.",
+      "como_usar": "É o repertório perfeito para o paradoxo brasileiro: um dos maiores produtores de alimento do mundo com população passando fome.",
+      "conexoes": [
+        "Fome como construção social",
+        "Paradoxo entre produção e acesso",
+        "Desigualdade de renda",
+        "Política pública de alimentação"
+      ],
+      "citacao_chave": "A fome é uma construção social, não uma fatalidade da natureza.",
+      "frase_de_aplicacao": "Ao demonstrar, em Geografia da Fome, que a fome é uma construção social e não uma fatalidade, Josué de Castro oferece a chave para compreender (problema).",
+      "temas_compativeis": ["T06", "T09"],
+      "cuidado_de_uso": "Repertório de nicho com potência alta. Fora do eixo alimentação, renda e desigualdade, não force."
+    }
+  ],
+  "introducoes": [
+    {
+      "id": "I01",
+      "tipo": "Contextualização histórica + tese",
+      "estrutura": "Recorte histórico → ponte para o presente → tese",
+      "modelo_pronto": "Ao longo do século (século), (processo histórico) transformou a organização da sociedade brasileira e prometeu (promessa). No entanto, essa mudança não alcançou (grupo ou dimensão), de modo que (problema) persiste no país contemporâneo. Nesse contexto, é evidente que (tese: causa 1) e (causa 2) sustentam esse cenário e exigem enfrentamento.",
+      "exemplo_aplicado": "Ao longo do século XX, a legislação trabalhista brasileira consolidou direitos que prometiam proteger quem vive do próprio trabalho. No entanto, a chegada das plataformas digitais reorganizou o emprego sem reorganizar a proteção, de modo que milhões de trabalhadores hoje atuam sem vínculo, previdência ou previsibilidade de renda. Nesse contexto, é evidente que o vazio regulatório e a falsa promessa de autonomia sustentam a precarização do trabalho por aplicativos no Brasil.",
+      "tema_do_exemplo": "T08",
+      "elementos": ["Recorte histórico", "Ponte para o presente", "Delimitação do problema", "Tese com duas causas"],
+      "quando_usar": "Temas estruturais, com raiz histórica clara: trabalho, educação, desigualdade, direitos. É a introdução mais segura da prova."
+    },
+    {
+      "id": "I02",
+      "tipo": "Repertório + análise + tese",
+      "estrutura": "Repertório → análise em uma linha → ponte → tese",
+      "modelo_pronto": "Em (obra/autor/lei), (ideia central do repertório). Essa (constatação/advertência) ilumina a realidade brasileira, na qual (problema) se mantém apesar de (contraste). Diante disso, percebe-se que (tese: causa 1) e (causa 2) impedem a superação desse quadro.",
+      "exemplo_aplicado": "Em Geografia da Fome, Josué de Castro demonstrou que a fome não é uma fatalidade da natureza, mas uma construção social. Essa constatação ilumina a realidade brasileira, na qual milhões de pessoas não têm o que comer apesar de o país figurar entre os maiores produtores de alimentos do mundo. Diante disso, percebe-se que a desigualdade de renda e a descontinuidade das políticas de segurança alimentar sustentam a fome no Brasil.",
+      "tema_do_exemplo": "T09",
+      "elementos": ["Repertório nomeado", "Ideia central", "Análise que conecta ao Brasil", "Tese com duas causas"],
+      "quando_usar": "Quando você domina de fato o repertório. É a introdução que mais pontua na Competência 2, e a que mais derruba quem cita sem entender."
+    },
+    {
+      "id": "I03",
+      "tipo": "Dado + problema + tese",
+      "estrutura": "Dado ou constatação de pesquisa → dimensão do problema → tese",
+      "modelo_pronto": "Levantamentos de (fonte) evidenciam que (constatação qualitativa sobre o problema). Esse cenário revela que (problema) não é episódico, mas estrutural, e afeta principalmente (grupo mais atingido). Assim, torna-se necessário analisar (causa 1) e (causa 2), fatores que perpetuam essa realidade.",
+      "exemplo_aplicado": "Levantamentos do IBGE evidenciam que o sofrimento psíquico entre jovens brasileiros cresce em ritmo superior à capacidade de atendimento da rede pública. Esse cenário revela que a crise de saúde mental na adolescência não é episódica, mas estrutural, e afeta principalmente estudantes da escola pública, sem acesso a acompanhamento profissional. Assim, torna-se necessário analisar a escassez de suporte psicológico no ambiente escolar e o silêncio familiar diante do adoecimento, fatores que perpetuam essa realidade.",
+      "tema_do_exemplo": "T04",
+      "elementos": ["Fonte confiável", "Constatação qualitativa", "Delimitação e grupo afetado", "Tese com duas causas"],
+      "quando_usar": "Temas com forte base empírica: trabalho, renda, educação, saúde. Regra de ouro: formule o dado de modo qualitativo. Número inventado custa mais caro do que dado nenhum."
+    },
+    {
+      "id": "I04",
+      "tipo": "Contraste entre norma e realidade + tese",
+      "estrutura": "O que a lei garante → o que a realidade mostra → tese",
+      "modelo_pronto": "A Constituição Federal de 1988 assegura (direito) como dever do Estado e direito de todos. Na prática, contudo, (problema), o que revela a distância entre a garantia formal e a experiência concreta do cidadão brasileiro. Sob essa ótica, verifica-se que (causa 1) e (causa 2) sustentam esse descompasso.",
+      "exemplo_aplicado": "A Constituição Federal de 1988 assegura o transporte como direito social e dever do Estado. Na prática, contudo, milhões de brasileiros gastam horas diárias em deslocamentos caros e precários entre a periferia e o centro, o que revela a distância entre a garantia formal e a experiência concreta do cidadão. Sob essa ótica, verifica-se que a prioridade histórica ao transporte individual e a ausência de planejamento urbano sustentam esse descompasso.",
+      "tema_do_exemplo": "T07",
+      "elementos": ["Norma citada com precisão", "Realidade contrastante", "Nomeação do descompasso", "Tese com duas causas"],
+      "quando_usar": "Quando o tema tem direito garantido em lei. É a introdução mais versátil da biblioteca: funciona em todos os dez temas deste lote."
+    },
+    {
+      "id": "I05",
+      "tipo": "Alusão a obra + ponte + tese",
+      "estrutura": "Cena ou imagem da obra → ponte analítica → tese",
+      "modelo_pronto": "Em (obra), (cena ou imagem central da obra). A imagem funciona como metáfora do Brasil atual, em que (problema). Nesse sentido, é possível afirmar que (causa 1) e (causa 2) explicam a permanência desse cenário.",
+      "exemplo_aplicado": "Em Tempos Modernos, de Charles Chaplin, o operário é literalmente engolido pela engrenagem da fábrica que deveria servi-lo. A imagem funciona como metáfora do Brasil atual, em que o avanço da inteligência artificial redesenha profissões inteiras sem que o trabalhador tenha qualquer preparo ou proteção para acompanhá-lo. Nesse sentido, é possível afirmar que a ausência de políticas de requalificação e o vazio regulatório sobre o uso da IA explicam a permanência desse cenário.",
+      "tema_do_exemplo": "T01",
+      "elementos": ["Obra nomeada com autor e cena", "Ponte analítica explícita", "Delimitação", "Tese com duas causas"],
+      "quando_usar": "Quando existe imagem forte e conhecida que sustente analogia. Cuidado: a ponte precisa ser explícita. Sem ela, vira enfeite e a Competência 2 não sobe."
+    }
+  ],
+  "argumentos": [
+    {
+      "id": "A01",
+      "nome": "Consequência Social",
+      "tipo": "Causa → Consequência",
+      "como_usar": "Apresente o impacto do problema sobre a vida concreta das pessoas: exclusão, adoecimento, perda de direitos, aprofundamento da desigualdade. É o argumento mais seguro da prova e o que melhor sustenta a Competência 3.",
+      "modelo_pronto": "Em primeiro lugar, é preciso considerar que (causa do problema) produz efeitos diretos sobre (grupo atingido). Isso ocorre porque (explicação do mecanismo), o que faz com que (consequência concreta na vida das pessoas). Nesse sentido, (repertório) evidencia que (análise do repertório aplicada ao problema). Assim, (problema) deixa de ser questão isolada e se converte em (dimensão social maior), atingindo com mais força quem já vive em situação de vulnerabilidade.",
+      "exemplo_aplicado": "Em primeiro lugar, é preciso considerar que a escassez de suporte psicológico na escola pública produz efeitos diretos sobre o adolescente brasileiro. Isso ocorre porque o sofrimento psíquico raramente se manifesta como pedido explícito de ajuda, o que faz com que sinais de adoecimento sejam confundidos com desinteresse ou indisciplina até que o quadro se agrave. Nesse sentido, dados do IBGE evidenciam que jovens da rede pública têm acesso significativamente menor a acompanhamento profissional. Assim, a crise de saúde mental deixa de ser questão individual e se converte em falha de política pública, atingindo com mais força quem já vive em situação de vulnerabilidade.",
+      "tema_do_exemplo": "T04",
+      "conectivos_recomendados": ["Em primeiro lugar", "Isso ocorre porque", "Nesse sentido", "Dessa forma", "Por conseguinte", "Assim"],
+      "dica_de_fechamento": "Feche o parágrafo ampliando a escala: de indivíduo para grupo, de grupo para sociedade. Nunca feche com o próprio exemplo."
+    },
+    {
+      "id": "A02",
+      "nome": "Consequência Econômica",
+      "tipo": "Causa → Consequência",
+      "como_usar": "Apresente os impactos econômicos do problema: custos para o Estado, desperdício, prejuízo à produtividade, perda de renda, concentração de riqueza. Funciona bem como segundo parágrafo, complementando o argumento social.",
+      "modelo_pronto": "Além disso, (problema) gera custos que ultrapassam a esfera individual. Ao (mecanismo econômico do problema), o país (prejuízo concreto: desperdiça, deixa de arrecadar, perde produtividade, transfere custo ao Estado). Como demonstra (repertório), (análise aplicada). Dessa maneira, aquilo que se apresenta como economia no curto prazo se converte em (prejuízo maior no longo prazo), comprometendo o desenvolvimento nacional.",
+      "exemplo_aplicado": "Além disso, a evasão escolar gera custos que ultrapassam a esfera individual. Ao interromper a formação de milhares de jovens antes da conclusão do ensino médio, o país reduz sua capacidade produtiva futura e amplia a demanda por programas assistenciais que poderiam ter sido evitados. Como demonstra o compromisso assumido pelo Brasil na Agenda 2030 da ONU, garantir educação de qualidade é condição para o desenvolvimento econômico sustentável. Dessa maneira, aquilo que aparenta ser uma escolha individual do estudante se converte em perda coletiva de longo prazo, comprometendo o desenvolvimento nacional.",
+      "tema_do_exemplo": "T10",
+      "conectivos_recomendados": ["Além disso", "Ao passo que", "Como consequência", "Dessa maneira", "Por outro lado", "Nesse cenário"],
+      "dica_de_fechamento": "O melhor fechamento econômico é o paradoxo: o que parece economia hoje é custo maior amanhã."
+    },
+    {
+      "id": "A03",
+      "nome": "Contraste Histórico",
+      "tipo": "Comparação",
+      "como_usar": "Mostre que o problema tem raiz antiga e que a permanência dele revela escolha, não acaso. Excelente para temas estruturais. Rende muito na Competência 2 quando ancorado em repertório histórico.",
+      "modelo_pronto": "Convém observar, ainda, que (problema) não é fenômeno recente. Historicamente, (processo ou período histórico) já apresentava (versão anterior do problema), o que demonstra a permanência de (estrutura que sustenta o problema). A diferença é que hoje (forma atual do problema). Como analisa (repertório), (análise). Portanto, tratar (problema) como novidade impede o país de enfrentar aquilo que o sustenta há décadas: (raiz estrutural).",
+      "exemplo_aplicado": "Convém observar, ainda, que a precarização do trabalho não é fenômeno recente. Historicamente, a industrialização já submetia o trabalhador a jornadas exaustivas sob a promessa de progresso, o que demonstra a permanência de uma lógica que trata a proteção social como obstáculo à produtividade. A diferença é que hoje a engrenagem não é física, mas algorítmica. Como ilustra Tempos Modernos, de Charles Chaplin, o operário é engolido pela máquina que deveria servi-lo. Portanto, tratar a uberização como novidade tecnológica impede o país de enfrentar aquilo que a sustenta há mais de um século: a transferência do risco do capital para quem vive do próprio trabalho.",
+      "tema_do_exemplo": "T08",
+      "conectivos_recomendados": ["Convém observar", "Historicamente", "Ao passo que", "Diferentemente de", "Contudo", "Portanto"],
+      "dica_de_fechamento": "Feche nomeando a raiz estrutural. É a linha que separa a redação boa da mediana: mostrar que o problema não é acidente."
+    },
+    {
+      "id": "A04",
+      "nome": "Fundamento Legal",
+      "tipo": "Argumento de autoridade",
+      "como_usar": "Contraste o direito garantido em lei com a realidade. Argumento de alta segurança: a norma é fato verificável, não opinião. Funciona em qualquer tema com base legal.",
+      "modelo_pronto": "Sob a ótica legal, cabe destacar que (lei ou norma) assegura (direito) como (dever do Estado / direito de todos). Na prática, contudo, (realidade contrastante), o que configura não apenas um problema social, mas o descumprimento de uma garantia formal. Essa distância entre o texto e a realidade revela que (causa da omissão: falta de fiscalização, ausência de orçamento, vazio regulatório). Enquanto a norma permanecer sem efetividade, (grupo atingido) seguirá titular de um direito que não consegue exercer.",
+      "exemplo_aplicado": "Sob a ótica legal, cabe destacar que a Constituição Federal de 1988 assegura o transporte como direito social e dever do Estado. Na prática, contudo, milhões de brasileiros gastam horas diárias em deslocamentos caros e precários entre a periferia e o centro, o que configura não apenas um problema urbano, mas o descumprimento de uma garantia formal. Essa distância entre o texto e a realidade revela a ausência de planejamento e de investimento contínuo no transporte coletivo. Enquanto a norma permanecer sem efetividade, a população periférica seguirá titular de um direito à cidade que não consegue exercer.",
+      "tema_do_exemplo": "T07",
+      "conectivos_recomendados": ["Sob a ótica legal", "Cabe destacar", "Na prática, contudo", "Todavia", "Isso posto", "Enquanto"],
+      "dica_de_fechamento": "A construção \"titular de um direito que não consegue exercer\" fecha o parágrafo com força e prepara a intervenção. Adapte ao tema, mas mantenha a lógica."
+    },
+    {
+      "id": "A05",
+      "nome": "Evidência e Dado",
+      "tipo": "Argumento por evidência",
+      "como_usar": "Sustente a afirmação com constatação de pesquisa e mostre que o problema é estrutural, não pontual. Regra absoluta: nunca invente número. Formule o dado de modo qualitativo, indicando a fonte e a direção da constatação.",
+      "modelo_pronto": "Os números confirmam a gravidade do quadro. Levantamentos de (fonte confiável) evidenciam que (constatação qualitativa: cresce, é significativamente maior, atinge sobretudo, permanece abaixo de). Esse dado revela que (problema) não decorre de casos isolados, mas de (fator estrutural), atingindo de forma desigual (grupo mais afetado). Quando (causa) se mantém sem enfrentamento, (consequência mensurável). A evidência, portanto, desautoriza a leitura de que (visão simplista do problema).",
+      "exemplo_aplicado": "Os números confirmam a gravidade do quadro. Levantamentos do IBGE evidenciam que a insegurança alimentar atinge de forma significativamente mais intensa domicílios de menor renda, ainda que o país figure entre os maiores produtores de alimentos do mundo. Esse dado revela que a fome não decorre da escassez de comida, mas da desigualdade no acesso a ela, atingindo sobretudo famílias periféricas e chefiadas por mulheres. Quando a política de segurança alimentar sofre descontinuidade, o retrocesso é imediato e mensurável. A evidência, portanto, desautoriza a leitura de que a fome seja consequência de esforço individual insuficiente.",
+      "tema_do_exemplo": "T09",
+      "conectivos_recomendados": ["Os números confirmam", "Levantamentos evidenciam", "Esse dado revela", "Ainda que", "Nesse contexto", "Portanto"],
+      "dica_de_fechamento": "Feche derrubando a visão simplista do problema. É o movimento que mais impressiona: o dado não só prova, ele refuta."
+    }
+  ],
+  "intervencoes": [
+    {
+      "id": "V01",
+      "nome": "Educação e conscientização",
+      "agente": "Ministério da Educação, em parceria com as escolas de educação básica",
+      "acao": "Inserir no currículo trabalho pedagógico contínuo sobre (tema)",
+      "meio": "Por meio de oficinas, projetos interdisciplinares e materiais didáticos próprios",
+      "finalidade": "A fim de formar cidadãos capazes de reconhecer e enfrentar (problema)",
+      "detalhamento": "Com formação específica dos professores e avaliação periódica dos resultados por secretaria estadual",
+      "exemplo_completo": "Diante do exposto, cabe ao Ministério da Educação, em parceria com as escolas de educação básica, inserir a educação midiática no currículo do ensino fundamental e médio. Isso deve ocorrer por meio de oficinas de checagem de informação e projetos interdisciplinares que analisem o funcionamento dos algoritmos das redes, com formação específica dos professores para conduzir essas atividades. A finalidade é formar estudantes capazes de identificar conteúdo falso antes de compartilhá-lo, reduzindo a circulação da desinformação no país.",
+      "temas_compativeis": ["T01", "T02", "T04", "T10"],
+      "nota_competencia_5": "Os cinco elementos precisam estar visíveis. \"Detalhamento\" não é repetir a ação com outras palavras: é dizer como ela se viabiliza (quem forma o professor, quem avalia, com que recurso)."
+    },
+    {
+      "id": "V02",
+      "nome": "Política pública e fiscalização",
+      "agente": "O Poder Público, por meio do (ministério competente)",
+      "acao": "Criar e fiscalizar política pública específica de (área)",
+      "meio": "Por meio de regulamentação própria, destinação orçamentária e canais de denúncia",
+      "finalidade": "A fim de garantir (direito) à população atingida por (problema)",
+      "detalhamento": "Com metas mensuráveis, prazos definidos e publicação periódica de indicadores",
+      "exemplo_completo": "Portanto, cabe ao Poder Público, por meio do Ministério do Trabalho, regulamentar a atividade de trabalhadores de plataformas digitais. A medida deve ocorrer por meio de legislação específica que assegure previdência, transparência sobre os critérios algorítmicos de remuneração e canal de recurso contra bloqueios automáticos, acompanhada de fiscalização periódica das empresas. O objetivo é garantir que a inovação tecnológica não se sustente sobre a retirada de direitos historicamente conquistados.",
+      "temas_compativeis": ["T01", "T02", "T03", "T05", "T06", "T07", "T08", "T09", "T10"],
+      "nota_competencia_5": "É a intervenção mais versátil da biblioteca. Justamente por isso, precisa de detalhamento concreto. \"O governo deve criar leis\" é intervenção vazia e não pontua."
+    },
+    {
+      "id": "V03",
+      "nome": "Campanha informativa pela mídia",
+      "agente": "A mídia, em parceria com o (órgão competente)",
+      "acao": "Promover campanha informativa sobre (tema)",
+      "meio": "Por meio de reportagens, conteúdo em redes sociais e inserções em rádio e TV",
+      "finalidade": "A fim de conscientizar a população sobre (problema) e orientar sobre (solução ou serviço disponível)",
+      "detalhamento": "Com linguagem acessível, alcance regionalizado e divulgação dos canais públicos de atendimento",
+      "exemplo_completo": "Nesse sentido, é necessário que a mídia, em parceria com o Ministério da Saúde, promova campanha permanente sobre saúde mental na adolescência. A ação deve ocorrer por meio de reportagens, conteúdos em plataformas frequentadas por jovens e inserções em TV aberta, empregando linguagem acessível e divulgando os canais gratuitos de atendimento psicológico. A finalidade é romper o silêncio familiar em torno do sofrimento psíquico e indicar caminhos concretos de ajuda antes que o quadro se agrave.",
+      "temas_compativeis": ["T02", "T03", "T04", "T07", "T09"],
+      "nota_competencia_5": "Intervenção de mídia é frequentemente rasa. O que a salva é o detalhamento: dizer para quem, em que canal e com qual linguagem."
+    },
+    {
+      "id": "V04",
+      "nome": "Mobilização da sociedade civil",
+      "agente": "Organizações não governamentais e movimentos sociais, com apoio do poder público municipal",
+      "acao": "Articular ações locais de (enfrentamento ou apoio)",
+      "meio": "Por meio de projetos comunitários, mutirões e parcerias com escolas e associações de bairro",
+      "finalidade": "A fim de alcançar (grupo) onde o Estado ainda não chega",
+      "detalhamento": "Com editais de financiamento público e mapeamento das áreas de maior vulnerabilidade",
+      "exemplo_completo": "Assim, organizações da sociedade civil, com apoio das prefeituras, devem articular redes locais de segurança alimentar. A iniciativa deve ocorrer por meio de cozinhas comunitárias, hortas urbanas e parcerias com escolas e associações de bairro, financiadas por editais públicos e orientadas por mapeamento das áreas de maior vulnerabilidade. O propósito é garantir alimentação adequada às famílias que a política federal ainda não alcança, tratando a fome como responsabilidade coletiva.",
+      "temas_compativeis": ["T03", "T05", "T06", "T07", "T08", "T09", "T10"],
+      "nota_competencia_5": "Boa como intervenção complementar. Sozinha, transfere ao terceiro setor o dever do Estado, e isso enfraquece o texto. Combine com V02."
+    },
+    {
+      "id": "V05",
+      "nome": "Formação e capacitação profissional",
+      "agente": "O (ministério competente), em conjunto com universidades públicas e institutos federais",
+      "acao": "Implementar programa de formação e capacitação de (profissionais ou trabalhadores)",
+      "meio": "Por meio de cursos gratuitos presenciais e a distância, com certificação",
+      "finalidade": "A fim de preparar (grupo) para (nova demanda ou atendimento adequado)",
+      "detalhamento": "Com prioridade para regiões de maior vulnerabilidade, bolsa de permanência e avaliação de resultado",
+      "exemplo_completo": "Convém, portanto, que o Ministério do Trabalho, em conjunto com os institutos federais, implemente um programa nacional de requalificação profissional voltado à inteligência artificial. O programa deve ocorrer por meio de cursos gratuitos, presenciais e a distância, com certificação reconhecida e bolsa de permanência para trabalhadores de baixa renda, priorizando regiões com maior índice de desemprego. A finalidade é assegurar que o ganho de produtividade trazido pela automação não se converta em exclusão de quem sempre viveu do próprio trabalho.",
+      "temas_compativeis": ["T01", "T04", "T05", "T06", "T08"],
+      "nota_competencia_5": "Excelente para temas de trabalho, educação e saúde. O detalhamento forte aqui é o recorte social: quem tem prioridade e como se garante permanência."
+    }
+  ]
+}
